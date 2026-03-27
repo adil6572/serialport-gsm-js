@@ -1,0 +1,109 @@
+{
+  "name": "serialport-gsm-ts",
+  "version": "1.0.0",
+  "description": "Serialport implementation for GSM commands (send text/flash messages, read, etc.)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "default": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "example": "tsx example/example.ts",
+    "prepare": "npm run build",
+    "start": "nodemon test.js",
+    "test": "npm run build"
+  },
+  "dependencies": {
+    "node-pdu": "^1.0.15",
+    "serialport": "^10.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "nodemon": "^2.0.20",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adil6572/serialport-gsm-ts.git"
+  },
+  "homepage": "https://github.com/adil6572/serialport-gsm-ts#readme",
+  "bugs": {
+    "url": "https://github.com/adil6572/serialport-gsm-ts/issues"
+  },
+  "keywords": [
+    "gsm",
+    "gsm modem",
+    "at commands",
+    "hayes commands",
+    "sms",
+    "send sms",
+    "receive sms",
+    "flash message",
+    "class 0 sms",
+    "text mode sms",
+    "serial",
+    "serial port",
+    "serialport",
+    "uart",
+    "usb modem",
+    "usb serial",
+    "com",
+    "com port",
+    "tty",
+    "ttyusb",
+    "ttyacm",
+    "raspberry pi",
+    "linux serial",
+    "nodejs",
+    "node",
+    "typescript",
+    "ts",
+    "node serialport",
+    "device communication",
+    "gsm module",
+    "sim800",
+    "sim900",
+    "sim7600",
+    "modem control",
+    "message automation"
+  ],
+  "author": {
+    "name": "Adil Shaikh",
+    "url": "https://github.com/adil6572"
+  },
+  "maintainers": [
+    {
+      "name": "Adil Shaikh",
+      "url": "https://github.com/adil6572"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Aadil Shaikh",
+      "email": "adilshaikh6572@gmail.com",
+      "url": "https://github.com/adil6572"
+    }
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
